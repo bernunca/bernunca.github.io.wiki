@@ -1,2 +1,1 @@
-# Bernunça
-## Mozilla Campus Club
+# Bernunça Mozilla Campus Club
